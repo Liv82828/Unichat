@@ -1,87 +1,51 @@
 # UniChat
 
-\<div align="center">
+**One platform. Multiple minds. Infinite conversations.**
 
-# UniChat
+O UniChat é uma plataforma que reúne diferentes inteligências artificiais em um único ambiente, permitindo criar personagens, personalizar personalidades e explorar conversas com memória persistente.
 
-### One platform. Multiple minds. Infinite conversations.
+## ✨ Funcionalidades
 
-Uma nova maneira de explorar, criar e interagir com inteligências artificiais.
+- **Multi-IA:** conecte diferentes modelos de inteligência artificial.
+- **Personagens:** crie personagens com personalidades e comportamentos únicos.
+- **Memória persistente:** mantenha informações importantes entre conversas.
+- **Conversas artificiais:** geração procedural de diálogos e interações.
+- **Personalização:** configure experiências e comportamentos.
+- **Chats independentes:** organize diferentes conversas e cenários.
 
+## 🧠 O conceito
 
-\
+O UniChat busca ir além dos chatbots tradicionais, oferecendo um ambiente onde diferentes IAs podem ter suas próprias personalidades, memórias e formas de interação.
 
-
-\</div>
-
----
-
-## Sobre o projeto
-
-O **UniChat** é uma plataforma de conversação que conecta diferentes inteligências artificiais em um único ambiente.
-
-Mais do que simplesmente conversar com modelos de IA, o UniChat permite criar personagens, desenvolver personalidades, construir relações entre conversas e experimentar interações com memória persistente.
-
-A proposta é transformar conversas tradicionais em experiências mais dinâmicas, personalizáveis e inteligentes.
-
-## Funcionalidades
-
-| Recurso                 | Descrição                                              |
-| ----------------------- | ------------------------------------------------------ |
-| Multi-IA                | Utilize diferentes modelos de inteligência artificial. |
-| Personagens             | Crie personagens com personalidades próprias.          |
-| Memória                 | Preserve informações importantes entre conversas.      |
-| Chats artificiais       | Gere conversas e interações proceduralmente.           |
-| Personalização          | Configure comportamentos e características das IAs.    |
-| Conversas independentes | Organize diferentes experiências em chats separados.   |
-
-## Diferenciais
-
-- **Liberdade criativa:** crie suas próprias experiências.
-- **Memória contextual:** personagens podem manter continuidade entre interações.
-- **Múltiplos modelos:** diferentes inteligências em uma mesma plataforma.
-- **Experiências dinâmicas:** conversas que vão além de perguntas e respostas.
-
-## Visão do projeto
-
-O objetivo do UniChat é construir um ambiente onde diferentes inteligências artificiais possam coexistir, cada uma com suas próprias características, memórias e formas de interação.
-
-## Instalação
+## 🛠️ Instalação
 
 ```bash
 git clone https://github.com/SEU-USUARIO/UniChat.git
 cd UniChat
 ```
 
-Consulte as instruções específicas de instalação e configuração conforme a estrutura do projeto.
+Configure as dependências e as variáveis de ambiente necessárias para executar o projeto.
 
-## Desenvolvimento
+## 🚧 Desenvolvimento
 
-O UniChat está em desenvolvimento ativo. Funcionalidades, integrações e melhorias podem mudar conforme a evolução do projeto.
+O UniChat está em desenvolvimento ativo. Novos recursos, integrações e melhorias serão adicionados conforme a evolução do projeto.
 
-## Roadmap
+## 🗺️ Roadmap
 
-- [x] Conceito de plataforma multi-IA
-- [ ] Expansão do sistema de personagens
-- [ ] Aprimoramento da memória persistente
-- [ ] Mais integrações de modelos
-- [ ] Melhorias na geração procedural
-- [ ] Otimização geral da plataforma
+- [ ] Expandir integrações com modelos de IA.
+- [ ] Aprimorar o sistema de memória.
+- [ ] Desenvolver novos recursos para personagens.
+- [ ] Melhorar a geração procedural de conversas.
+- [ ] Expandir as opções de personalização.
 
-## Contribuição
+## 🤝 Contribuições
 
-Sugestões, ideias e contribuições são bem-vindas! O objetivo é continuar expandindo o UniChat e suas possibilidades.
+Ideias, sugestões e contribuições são bem-vindas!
 
-## Licença
+## 📄 Licença
 
 A definir.
 
 ---
 
-\<div align="center">
-
-**UniChat**
-
-*Different minds. One place.*
-
-\</div>
+**UniChat** — Different minds. One place.
